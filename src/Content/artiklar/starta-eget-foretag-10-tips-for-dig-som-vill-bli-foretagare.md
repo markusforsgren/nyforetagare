@@ -1,11 +1,11 @@
 ---
 title: Starta eget företag – 10 tips för dig som vill bli företagare
 ingress: Funderar du på att starta eget företag? Ta del av 10 konkreta tips om affärsidéer, ekonomi, marknadsföring, försäljning och vägen till eget företagande.
-kategori: reportage
+kategori: affarsideer
 datum: 2026-12-08
-skribent: elin sundh
+skribent: Redaktionen
 bild: /img/uploads/starta-eget-foretag-10-tips-for-dig-som-vill-bli-foretagare-1796741795158.jpg
-utkast: true
+utkast: false
 skapad_av: elin@nyforetagare.se
 ---
 
