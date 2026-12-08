@@ -4,6 +4,7 @@ ingress: Funderar du på att starta eget företag? Ta del av 10 konkreta tips om
 kategori: reportage
 datum: 2026-12-08
 skribent: elin sundh
+bild: /img/uploads/starta-eget-foretag-10-tips-for-dig-som-vill-bli-foretagare-1796741795158.jpg
 utkast: true
 skapad_av: elin@nyforetagare.se
 ---
