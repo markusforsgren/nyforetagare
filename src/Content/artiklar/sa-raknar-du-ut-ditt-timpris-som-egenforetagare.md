@@ -84,15 +84,15 @@ Vill du erbjuda ett introduktionspris? Var då tydlig med vad ditt ordinarie pri
 **8. Glöm inte att se över ditt timpris.** Ditt första timpris behöver inte vara ditt sista. När du får fler kunder, bygger upp din erfarenhet och utvecklar ditt erbjudande kan du också justera dina priser.
 
 Se över din prissättning minst en gång om året, eller när dina kostnader, din kompetens eller efterfrågan på dina tjänster förändras.
-Checklista – har du satt rätt timpris?
-Din priskoll
 
-0 av 10 klara
-
+Din checklista:
 
 [ ] Jag har räknat på min önskade inkomst.
+
 [ ] Jag har räknat in sociala avgifter och pension.
+
 [ ] Jag har tagit höjd för semester och sjukfrånvaro.
+
 [ ] Jag har koll på företagets samtliga kostnader.
 [ ] Jag har gjort en realistisk uppskattning av mina fakturerbara timmar.
 [ ] Jag har skapat utrymme för buffert och vinst.
