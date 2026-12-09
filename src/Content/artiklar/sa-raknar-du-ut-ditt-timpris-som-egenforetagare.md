@@ -9,6 +9,7 @@ skapad_av: elin@nyforetagare.se
 ---
 
 **1. Utgå från vad du vill tjäna**
+
 Börja med att fundera på vilken månadslön du vill ha. Vad behöver du för att få din privatekonomi att gå ihop och vad tycker du att din kompetens och erfarenhet är värd?
 
 Kom ihåg att du som egenföretagare själv behöver stå för flera av de kostnader och förmåner som en arbetsgivare normalt ansvarar för.
