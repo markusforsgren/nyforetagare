@@ -35,6 +35,7 @@ En vanlig fallgrop bland nyföretagare är att överskatta antalet timmar som g�
 Som utgångspunkt kan du räkna med en faktureringsgrad på 50–70 procent av din faktiska arbetstid. I början kan den vara betydligt lägre. Det är alltså inte antalet timmar du arbetar som ska ligga till grund för ditt timpris, utan antalet timmar du faktiskt kan ta betalt för.
 
 **4. Räkna ut ditt timpris – ett konkret exempel**
+
 Vi tänker oss att du driver ett aktiebolag, säljer konsulttjänster och vill ha en månadslön på 35 000 kronor före skatt.
 
 Så här skulle din kalkyl kunna se ut på årsbasis:
