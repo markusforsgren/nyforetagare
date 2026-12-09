@@ -3,8 +3,8 @@ title: Så räknar du ut ditt timpris som egenföretagare
 ingress: Att sätta rätt timpris är en av de stora utmaningarna som nyföretagare. Du vill vara konkurrenskraftig och attraktiv för dina kunder, samtidigt som du behöver tjäna tillräckligt för att kunna leva på ditt företagande. Men hur vet du egentligen vad du ska ta betalt? Här guidar vi dig steg för steg.
 kategori: lonsamhet
 datum: 2026-12-09
-skribent: elin sundh
-utkast: true
+skribent: Redaktionen
+utkast: false
 skapad_av: elin@nyforetagare.se
 ---
 
