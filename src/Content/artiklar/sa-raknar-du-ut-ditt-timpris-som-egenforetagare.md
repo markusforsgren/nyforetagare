@@ -87,18 +87,15 @@ Se över din prissättning minst en gång om året, eller när dina kostnader, d
 
 Din checklista:
 
-[ ] Jag har räknat på min önskade inkomst.
-
-[ ] Jag har räknat in sociala avgifter och pension.
-
-[ ] Jag har tagit höjd för semester och sjukfrånvaro.
-
-[ ] Jag har koll på företagets samtliga kostnader.
-[ ] Jag har gjort en realistisk uppskattning av mina fakturerbara timmar.
-[ ] Jag har skapat utrymme för buffert och vinst.
-[ ] Jag har undersökt konkurrenternas priser.
-[ ] Jag har funderat på vilket värde jag skapar för kunden.
-[ ] Jag har koll på vilken moms som gäller för mina tjänster.
-[ ] Jag har bestämt när jag ska se över mina priser igen.
+- Jag har räknat på min önskade inkomst.
+- Jag har räknat in sociala avgifter och pension.
+- Jag har tagit höjd för semester och sjukfrånvaro.
+- Jag har koll på företagets samtliga kostnader.
+- Jag har gjort en realistisk uppskattning av mina fakturerbara timmar.
+- Jag har skapat utrymme för buffert och vinst.
+- Jag har undersökt konkurrenternas priser.
+- Jag har funderat på vilket värde jag skapar för kunden.
+- Jag har koll på vilken moms som gäller för mina tjänster.
+- Jag har bestämt när jag ska se över mina priser igen.
 
 Kom ihåg – målet är inte att vara billigast, utan att bygga ett företag som du kan leva på, utvecklas i och driva långsiktigt. Din tid, din kunskap och din kompetens har ett värde. Våga ta betalt för det!
