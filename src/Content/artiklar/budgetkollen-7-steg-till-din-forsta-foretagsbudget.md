@@ -4,7 +4,7 @@ ingress: Vad behöver du sälja för att kunna leva på ditt företag? Vilka kos
 kategori: affarsplan
 datum: 2026-12-09
 skribent: Redaktionen
-utkast: true
+utkast: false
 skapad_av: elin@nyforetagare.se
 ---
 
