@@ -8,14 +8,11 @@ utkast: false
 skapad_av: elin@nyforetagare.se
 ---
 
-**1. Utgå från vad du vill tjäna**
-
-Börja med att fundera på vilken månadslön du vill ha. Vad behöver du för att få din privatekonomi att gå ihop och vad tycker du att din kompetens och erfarenhet är värd?
+**1. Utgå från vad du vill tjäna.** Börja med att fundera på vilken månadslön du vill ha. Vad behöver du för att få din privatekonomi att gå ihop och vad tycker du att din kompetens och erfarenhet är värd?
 
 Kom ihåg att du som egenföretagare själv behöver stå för flera av de kostnader och förmåner som en arbetsgivare normalt ansvarar för.
 
-**2. Räkna in företagets alla kostnader**
-Ditt timpris ska täcka betydligt mer än din egen lön. Glöm inte att räkna med:
+**2. Räkna in företagets alla kostnader.** Ditt timpris ska täcka betydligt mer än din egen lön. Glöm inte att räkna med:
 - Sociala avgifter
 - Pensionssparande
 - Semester och sjukfrånvaro
@@ -28,16 +25,13 @@ Ditt timpris ska täcka betydligt mer än din egen lön. Glöm inte att räkna m
 - Kompetensutveckling
 Du behöver dessutom skapa utrymme för oförutsedda utgifter, vinst och framtida investeringar.
 
-**3. Hur många timmar kan du faktiskt fakturera?**
-En vanlig fallgrop bland nyföretagare är att överskatta antalet timmar som går att fakturera.
+**3. Hur många timmar kan du faktiskt fakturera?** En vanlig fallgrop bland nyföretagare är att överskatta antalet timmar som går att fakturera.
 
 Även om du arbetar 40 timmar i veckan kommer en del av tiden att gå åt till att hitta nya kunder, skriva offerter, marknadsföra företaget, sköta administration och planera verksamheten.
 
 Som utgångspunkt kan du räkna med en faktureringsgrad på 50–70 procent av din faktiska arbetstid. I början kan den vara betydligt lägre. Det är alltså inte antalet timmar du arbetar som ska ligga till grund för ditt timpris, utan antalet timmar du faktiskt kan ta betalt för.
 
-**4. Räkna ut ditt timpris – ett konkret exempel**
-
-Vi tänker oss att du driver ett aktiebolag, säljer konsulttjänster och vill ha en månadslön på 35 000 kronor före skatt.
+**4. Räkna ut ditt timpris – ett konkret exempel.** Vi tänker oss att du driver ett aktiebolag, säljer konsulttjänster och vill ha en månadslön på 35 000 kronor före skatt.
 
 Så här skulle din kalkyl kunna se ut på årsbasis:
 - Önskad årslön: 420 000 kr
@@ -61,8 +55,7 @@ Det visar hur stor betydelse din beläggning har för företagets lönsamhet.
 
 Siffrorna är ett förenklat räkneexempel. Har du enskild firma behöver du i stället räkna med egenavgifter och önskat överskott, eftersom du inte tar ut lön på samma sätt som i ett aktiebolag.
 
-**5. Undersök vad marknaden är beredd att betala**
-Nu vet du ungefär vad du behöver ta betalt. Men det betyder inte att det är vad du ska ta betalt.
+**5. Undersök vad marknaden är beredd att betala.** Nu vet du ungefär vad du behöver ta betalt. Men det betyder inte att det är vad du ska ta betalt.
 
 Undersök vad andra inom din bransch tar för liknande tjänster. Prata med andra företagare, potentiella kunder och branschorganisationer.
 
@@ -74,15 +67,13 @@ Fundera också på:
 - Hur stor är efterfrågan på dina tjänster?
 Prissätt inte enbart utifrån din tid, utan också utifrån värdet du skapar för kunden.
 
-**6. Våga ta betalt**
-Som nyföretagare kan det vara lockande att sätta ett lågt pris för att få sina första kunder. Men ett för lågt pris kan göra det svårt att skapa en lönsam verksamhet och att höja priset längre fram.
+**6. Våga ta betalt!** Som nyföretagare kan det vara lockande att sätta ett lågt pris för att få sina första kunder. Men ett för lågt pris kan göra det svårt att skapa en lönsam verksamhet och att höja priset längre fram.
 
 Ett lågt pris är inte heller alltid ett starkt försäljningsargument. För många kunder är kvalitet, kompetens, trygghet och leveranssäkerhet viktigare än att hitta det billigaste alternativet.
 
 Vill du erbjuda ett introduktionspris? Var då tydlig med vad ditt ordinarie pris är och hur länge erbjudandet gäller.
 
-**7. Måste du alltid ta betalt per timme?**
-Nej! Det finns flera sätt att ta betalt för dina tjänster.
+**7. Måste du alltid ta betalt per timme?** Nej! Det finns flera sätt att ta betalt för dina tjänster.
 - Timpris: Kunden betalar för den tid du lägger ner.
 - Fast pris: Kunden betalar ett överenskommet belopp för ett uppdrag.
 - Paketpris: Du erbjuder ett antal tjänster till ett gemensamt pris.
@@ -90,8 +81,7 @@ Nej! Det finns flera sätt att ta betalt för dina tjänster.
 - Värdebaserad prissättning: Priset utgår från nyttan och värdet du skapar för kunden.
 Även om du väljer en annan prismodell är det bra att känna till ditt lägsta hållbara timpris för att kunna bedöma om ett uppdrag är lönsamt.
 
-**8. Glöm inte att se över ditt timpris**
-Ditt första timpris behöver inte vara ditt sista. När du får fler kunder, bygger upp din erfarenhet och utvecklar ditt erbjudande kan du också justera dina priser.
+**8. Glöm inte att se över ditt timpris.** Ditt första timpris behöver inte vara ditt sista. När du får fler kunder, bygger upp din erfarenhet och utvecklar ditt erbjudande kan du också justera dina priser.
 
 Se över din prissättning minst en gång om året, eller när dina kostnader, din kompetens eller efterfrågan på dina tjänster förändras.
 Checklista – har du satt rätt timpris?
