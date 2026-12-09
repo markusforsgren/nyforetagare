@@ -4,6 +4,7 @@ ingress: Vad behöver du sälja för att kunna leva på ditt företag? Vilka kos
 kategori: affarsplan
 datum: 2026-12-09
 skribent: Redaktionen
+bild: /img/uploads/budgetkollen-7-steg-till-din-forsta-foretagsbudget-1796819528734.jpg
 utkast: false
 skapad_av: elin@nyforetagare.se
 ---
