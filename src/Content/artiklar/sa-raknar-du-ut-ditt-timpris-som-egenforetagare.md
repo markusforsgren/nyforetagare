@@ -4,6 +4,7 @@ ingress: Att sätta rätt timpris är en av de stora utmaningarna som nyföretag
 kategori: lonsamhet
 datum: 2026-12-09
 skribent: Redaktionen
+bild: /img/uploads/sa-raknar-du-ut-ditt-timpris-som-egenforetagare-1796821995417.jpg
 utkast: false
 skapad_av: elin@nyforetagare.se
 ---
